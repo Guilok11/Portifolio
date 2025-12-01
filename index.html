@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE-edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portifolio Website</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/9f42accb0d.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <div id="header">
+        <div class="container">
+            <nav>
+                <img src="images/logo1 (1).png" alt="logo" class="logo">
+                <ul id="sidemenu">
+                    <li><a href="#header">Home</a></li>
+                    <li><a href="#about">Sobre</a></li>
+                    <li><a href="#services">Serviços</a></li>
+                    <li><a href="#portfolio">Portifolio</a></li>
+                    <li><a href="#contact">Contato</a></li>
+                    <i class="fa-regular fa-circle-xmark" onclick="closemenu()"></i>
+                </ul>
+                <i class="fa-solid fa-list" onclick="openmenu()"></i>
+            </nav>
+            <div class="header-text">
+                <p>CS Student</p>
+                <h1>Hi, I'm <span>Guilherme</span><br>Correia From Brazil</h1>
+            </div>
+        </div>
+    </div>
+
+    <!-------------about------------------>
+
+    <div id="about">
+        <div class="container">
+            <div class="row">
+                <div class="about-col-1">
+                    <img src="images/user1.png">
+                </div>
+                <div class="about-col-2">
+                    <h1 class="sub-title">Sobre Mim</h1>
+                    <p>Estudante de Ciência da Computação na Uninter.
+                        Encaro a programação não apenas como
+                        escrita de código, mas como uma ferramenta lógica para
+                        solucionar quebra-cabeças do mundo real.
+                        Por ser uma pessoa introspectiva,
+                        desenvolvi uma forte capacidade de escuta e observação,
+                        o que me permite analisar requisitos com calma antes de propor soluções.
+
+                    </p>
+
+                    <div class="tab-titles">
+                        <p class="tab-links active-link" onclick="opentab('skills')">Habilidades</p>
+                        <p class="tab-links" onclick="opentab('experience')">Experiencia</p>
+                        <p class="tab-links" onclick="opentab('education')">Educação</p>
+                    </div>
+                    <div class="tab-contents active-tab" id="skills">
+                        <ul>
+                            <li><span>Web Development</span><br>Interfaces Web/App<br></li>
+                            <li><span>Backend</span><br>Conhecimento intermediario em python</li>
+                            <li><span>Frontend</span><br>Aplicações client-side</li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="experience">
+                        <ul>
+                            <li><span>2025</span><br>Estagiario no setor de TI</li>
+                            <li><span>Projetos</span><br>Projetos pessoais</li>
+
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="education">
+                        <ul>
+                            <li><span>Ciencia da Computação na Universidade UNIOESTE</span><br>5 Anos<br>Incompleto</li>
+                            <li><span>Ciencia da Computação na Universidade UNINTER</span><br>Cursando</li>
+
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-----------------services---------------->
+    <div id="services">
+        <div class="container">
+            <h1 class="sub-title">Sobre Skills</h1>
+            <div class="services-list">
+                <div>
+                    <h2>Web Developer</h2>
+                    <p> Iniciante na criação de soluções web modernas.
+                    </p>
+
+                </div>
+                <div>
+                    <h2>Back-end Developer</h2>
+                    <p> Desenvolvo aplicações back-end escaláveis e de fácil manutenção,
+                        utilizando tecnologias como Nest.js, Docker, Python,
+                        PostgreSQL.
+                    </p>
+
+                </div>
+                <div>
+                    <h2>Frontend</h2>
+                    <p> Crio aplicações client-side,
+                        priorizando a semântica do código e boas práticas.
+                        Utilizo tecnologias como Vue.js.
+                    </p>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!------------------------portfolio------------------->
+    <div id="portfolio">
+        <div class="container">
+            <h1 class="sub-title">Meus Trabalhos</h1>
+            <div class="work-list">
+                <div class="work">
+                    <img src="images/work1.png">
+                    <div class="layer">
+                        <h3>Genetic-Algorithm</h3>
+                        <p>Implementação de um Algoritmo Genético com:
+                            Método de seleção: Roleta. Método de cruzamento:
+                            Média geométrica.</p>
+                        <a href="https://github.com/Guilok11/Genetic-Algorithm">Learn More</a>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="images/work2.png">
+                    <div class="layer">
+                        <h3>Faça seu Lanche App</h3>
+                        <p>Aplicação web que permite aos usuários montarem
+                            seus próprios lanches personalizados.</p>
+                        <a href="https://github.com/Guilok11/vuelanchesys">Learn More</a>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="images/work3.jpg">
+                    <div class="layer">
+                        <h3>TSP Otimização por Colônia de Formigas</h3>
+                        <p>Problema do Caixeiro-Viajante (TSP) com Otimização por Colônia de Formigas (ACO)
+                            Estratégia: todas as formigas partem do mesmo vértice</p>
+                        <a
+                            href="https://github.com/Guilok11/Travelling-salesman-problem-TSP-with-Ant-colony-optimization-ACO-">Learn
+                            More</a>
+                    </div>
+                </div>
+            </div>
+            <a href="https://github.com/Guilok11" class="btn">Veja Mais</a>
+        </div>
+    </div>
+    <!---------------------------------Contact-------------------->
+
+    <div id="contact">
+        <div class="container">
+            <div class="row">
+                <div class="contact-left">
+                    <h1 class="sub-title">Contato</h1>
+                    <p>5184431@alunouninter.com</p>
+                    <p>42999382001</p>
+                </div>
+                <div class="contact-right"></div>
+                <form name="submit-to-google-sheet">
+                    <input type="text" name="Name" placeholder="Seu Nome" required>
+                    <input type="email" name="email" placeholder="Email" required>
+                    <textarea name="Message" rows="6" placeholder="Sua Mensagem"></textarea>
+                    <button type="submit" class="btn btn2">Enviar</button>
+                </form>
+                <span id="msg"></span>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>Copyright © Guilherme. Made by Guilherme</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
